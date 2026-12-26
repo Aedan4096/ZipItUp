@@ -1,6 +1,6 @@
 // Zip It Up: keeps a copy of the game in the browser so it opens without internet.
 // Tries the internet first every time (so updates arrive at once); the saved copy is only for when that fails.
-const CACHE = "zipitup-20261224032907";
+const CACHE = "zipitup-20261226000709";
 const FILES = [
   "./",
   "index.html",
